@@ -12,10 +12,10 @@ I work as a Student Network Infrastructure Technician on enterprise Cisco gear (
 | [🏠 homelab](https://github.com/siudrygaj/homelab) | Proxmox homelab with isolated VMs, default-deny firewalling and Zero Trust access | Proxmox · Tailscale · Cloudflare · Docker |
 
 ### 🛠️ Skills
-**Security & GRC:** ITGC testing concepts · MITRE ATT&CK · least privilege · audit trails · threat analysis
-**Cloud:** Azure (Functions, SQL, Key Vault, Logic Apps, Monitor, Policy) · managed identity · RBAC
-**Networking:** Cisco Catalyst · ISE · wireless · segmentation · Tailscale · Cloudflare Zero Trust
-**Code & tools:** Python · SQL · KQL · Bash · Git · Docker · Linux
+- **Security & GRC:** ITGC testing concepts · MITRE ATT&CK · least privilege · audit trails · threat analysis
+- **Cloud:** Azure (Functions, SQL, Key Vault, Logic Apps, Monitor, Policy) · managed identity · RBAC
+- **Networking:** Cisco Catalyst · ISE · wireless · segmentation · Tailscale · Cloudflare Zero Trust
+- **Code & tools:** Python · SQL · KQL · Bash · Git · Docker · Linux
 
 ### 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/jakob-siudryga)
